@@ -1,0 +1,19 @@
+# Python dan editor
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data lokal dan konfigurasi pribadi
+.env
+.env.*
+.streamlit/secrets.toml
+creditcard.csv
+hasil/lokal*/
+hasil/uji_lokal*.csv
+hasil/grafik_lokal*.png
